@@ -6,8 +6,7 @@
 [![Codeforces](https://img.shields.io/badge/Platform-Codeforces-blue)](https://codeforces.com)
 [![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=c%2B%2B)](https://isocpp.org/)
 [![GitHub Stars](https://img.shields.io/github/stars/PacemakerX/codeForces-my-solutions?style=social)](https://github.com/PacemakerX/codeForces-my-solutions/stargazers)
-[![License](https://img.shields.io/github/license/PacemakerX/codeForces-my-solutions)](./LICENSE)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/PacemakerX/codeForces-my-solutions)](https://github.com/PacemakerX/codeForces-my-solutions/commits/main)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/PacemakerX/codeForces-my-solutions)](https://github.com/PacemakerX/codeForces-my-solutions/commits/master)
 [![GitHub Repo Size](https://img.shields.io/github/repo-size/PacemakerX/codeForces-my-solutions)](https://github.com/PacemakerX/codeForces-my-solutions)
 [![GitHub Issues](https://img.shields.io/github/issues/PacemakerX/codeForces-my-solutions)](https://github.com/PacemakerX/codeForces-my-solutions/issues)
 
